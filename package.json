@@ -1,0 +1,16 @@
+{
+  "name": "tuna-udec",
+  "version": "2.0.0",
+  "description": "Sitio y administración de la Tuna de la Universidad de Concepción",
+  "main": "server/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "local": "ADMIN_OPEN=1 PORT=3002 node server/index.js",
+    "dev": "PORT=3002 node --watch server/index.js"
+  },
+  "engines": { "node": ">=10" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -20,20 +20,24 @@ angular.module('appRoutes', []).config(['$routeProvider', '$locationProvider', f
 
 		.when('/contacto', {
 			templateUrl: 'views/info.html',
-			controller: 'MainController'	
+			controller: 'MainController'
 		})
 
 		.when('/cancionero', {
 			templateUrl: 'views/songs.html',
-			controller: 'MainController'	
+			controller: 'MainController'
 		})
 
 		.when('/descargas', {
 			templateUrl: 'views/downloads.html',
-			controller: 'MainController'	
+			controller: 'MainController'
+		})
+
+		.otherwise({
+			redirectTo: '/'
 		});
 
-	
+
 
 
 }]);

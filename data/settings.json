@@ -1,0 +1,41 @@
+{
+  "siteName": "Tuna de la Universidad de Concepción",
+  "tagline": "Tradición universitaria desde 1992",
+  "footerText": "Ensayamos martes y jueves, 19:00 a 21:00 hrs · Segundo piso de la Casa del Deporte, Universidad de Concepción",
+  "email": "tunaudecconce@gmail.com",
+  "contacts": [
+    {
+      "name": "Alonso",
+      "phone": "9 9395 6559"
+    },
+    {
+      "name": "Benjamin",
+      "phone": "9 7553 7298"
+    }
+  ],
+  "contactIntro": "Si deseas contratar los servicios de la Tuna, ya sea para una serenata, cumpleaños, bautizo, matrimonio, etc., no dudes en contactar a estos hidalgos caballeros:",
+  "rehearsal": {
+    "days": "Martes y Jueves",
+    "time": "19:00 a 21:00 hrs",
+    "place": "Segundo piso de la Casa del Deporte, Universidad de Concepción"
+  },
+  "joinText": "Si te interesa sumarte a nuestras filas, ven a un ensayo. El único requisito es ser estudiante de la Universidad de Concepción.",
+  "social": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/tunaudec"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/tunaudec"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://www.youtube.com/@tunauniversidaddeconcepcio8596"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/tuna.udec/?hl=en"
+    }
+  ]
+}
